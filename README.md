@@ -10,24 +10,6 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
 
 ---
 
-<div align="center">
-
-  <h3>📊 Pedro Gama's GitHub Stats</h3>
-  
-  <img 
-    height="160em"
-    src="https://github-readme-stats.vercel.app/api?username=pedrogamadev&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"
-  />
-  
-  <img 
-    height="160em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogamadev&layout=compact&langs_count=8&theme=radical&hide_border=true"
-  />
-
-</div>
-
----
-
 ### 🧠 Tech Stack
 
 <div style="display: inline_block"><br>
@@ -57,16 +39,13 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
 ### 🌐 Onde me encontrar
 
 <div>
-  <a href="https://youtube.com/@SEU_CANAL" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/SEU_INSTAGRAM" target="_blank">
+  <a href="https://www.instagram.com/pedro_humbertoo" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/pedro-humberto-59719429a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:SEU_EMAIL" target="_blank">
+  <a href="mailto:pedrohumbertody@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
@@ -74,5 +53,5 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
 ---
 
 <div align="center">
-  <sub>💡 Sempre melhorando código, design e experiência de quem usa.</sub>
+  <sub>💡 Sempre construindo, estudando e melhorando — código, design e experiência.</sub>
 </div>
