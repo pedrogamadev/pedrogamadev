@@ -3,7 +3,7 @@
 Sou desenvolvedor **fullstack** apaixonado por criar soluções web com  
 **React, TypeScript, Node, Prisma e PostgreSQL**.
 
-- 🔭 Hoje trabalho em projetos como Protege Educa, AgenDunas e outros sistemas web
+- 🔭 Hoje trabalho em projetos de sistemas web. Estudando SAAS.
 - 🌱 Estudando cada vez mais **arquitetura, qualidade de código e sistemas distribuídos**
 - 💬 Curto falar sobre front elegante, back bem modelado e integração com IA
 - ⚡ Fun fact: provavelmente estou com o VS Code, Cursor e Figma abertos ao mesmo tempo
@@ -23,6 +23,7 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
   <img align="center" alt="Postgres" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
   <img align="center" alt="Git" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
   <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 </div>
 
 ---
