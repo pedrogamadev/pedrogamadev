@@ -1,12 +1,11 @@
-# Oii! Eu sou o Pedro Gama 👋
+# Oi! Eu sou o Pedro Gama 👋
 
 Sou desenvolvedor **fullstack** apaixonado por criar soluções web com  
 **React, TypeScript, Node, Prisma e PostgreSQL**.
 
-- 🔭 Hoje trabalho em projetos de sistemas web. Estudando SAAS.
-- 🌱 Estudando cada vez mais **arquitetura, qualidade de código e sistemas distribuídos**
-- 💬 Curto falar sobre front elegante, back bem modelado e integração com IA
-- ⚡ Fun fact: provavelmente estou com o VS Code, Cursor e Figma abertos ao mesmo tempo
+- Hoje trabalho em projetos de sistemas web. Estudando SAAS.
+- Estudando cada vez mais **arquitetura, qualidade de código e sistemas distribuídos**
+- Curto falar sobre front elegante, back bem modelado e integração com IA
 
 ---
 
