@@ -3,39 +3,51 @@
 Sou desenvolvedor **fullstack** apaixonado por criar soluções web com  
 **React, TypeScript, Node, Prisma e PostgreSQL**.
 
-- Hoje trabalho em projetos de sistemas web. Estudando SAAS.
-- Estudando cada vez mais **arquitetura, qualidade de código e sistemas distribuídos**
-- Curto falar sobre front elegante, back bem modelado e integração com IA
+- Trabalho como desenvolvedor na **Secretaria de Educação do Estado do RN (SEEC)**
+- Analista de sistemas no **Atacado da Maquiagem — Natal/RN**
+- Estudando cada vez mais **arquitetura, clean code e sistemas distribuídos**
+- Gosto de trabalhar com experiência do usuário — a tecnologia deve ser acessível a todos!
+
+---
+
+### 🏢 Arabella Dev
+
+Sou fundador da [**Arabella Dev**](https://arabella.dev.br/) — minha startup focada no desenvolvimento de produtos SaaS e soluções web de alta qualidade para negócios reais.
+
+**Produtos em produção e desenvolvimento:**
+
+| Produto | Status | Descrição |
+|---|---|---|
+| [**Catálogo Fácil**](https://www.catalogofacil.shop/) | ✅ Em produção | SaaS multi-tenant para criação de catálogos digitais com vitrine pública, painel administrativo, QR Code e planos Free/Pro. Ideal para pequenos negócios que precisam expor produtos sem precisar de um e-commerce completo. |
+| **Norteia** | 🚧 Em desenvolvimento | Plataforma de gestão e organização para negócios e equipes — focada em dar clareza sobre tarefas, processos e métricas de quem precisa de direção sem burocracia. |
 
 ---
 
 ### 🧠 Tech Stack
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="JS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="TS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Vite" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg">
-  <img align="center" alt="NodeJS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Express" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg">
-  <img align="center" alt="Prisma" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg">
-  <img align="center" alt="Postgres" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Supabase" height="40" width="40" src="https://cdn.simpleicons.org/supabase/3FCF8E">
-  <img align="center" alt="Git" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" alt="Render" height="40" width="40" src="https://cdn.simpleicons.org/render/46E3B7">
-  <img align="center" alt="Vercel" height="40" width="40" src="https://cdn.simpleicons.org/vercel/FFFFFF">
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
+[![Tech Stack](https://skillicons.dev/icons?i=js,ts,react,vite,nodejs,express,prisma,postgres,supabase,git,docker,vercel,python)](https://skillicons.dev)
 
 ---
 
 ### 🚀 Alguns focos atuais
 
-- Plataformas web para **educação** e gestão escolar
-- **Dashboards** com métricas, KPIs e visualizações claras
-- **APIs REST** bem estruturadas com autenticação e autorização
-- Automação de fluxo de trabalho usando **Node + Prisma + Postgres**
+- Arquitetura de **SaaS multi-tenant** com isolamento de dados por tenant, slugs públicos e controle de planos (Free/Pro)
+- **Autenticação e autorização** com JWT, refresh token, controle de roles e middleware de proteção por rota
+- **APIs REST** versionadas, com validação de input, tratamento de erros padronizado e separação clara de camadas (controller → service → repository)
+- Experiência com sistemas governamentais de alta criticidade — integração com o **FEE (Fundo Estadual de Educação)** no controle de contas das escolas estaduais do RN e consumo da **API oficial do Banco do Brasil** para consulta de extratos, saldos e notas fiscais
+- Modelagem de banco com **Prisma + PostgreSQL** — migrations, relacionamentos, índices e queries otimizadas
+- **Deploy e infraestrutura**: Render, Vercel, Supabase, variáveis de ambiente, CI básico e separação de ambientes (dev/prod)
+- Integração com serviços externos: **API de pagamentos (Karvix PAY), WhatsApp (n8n), autenticação OAuth**
+- Frontend com **React + TypeScript**, componentização, estado global e consumo de API com tratamento de loading/error
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pedrogamadev&show_icons=true&theme=tokyonight&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogamadev&layout=compact&langs_count=7&theme=tokyonight"/>
+</div>
 
 ---
 
@@ -50,6 +62,9 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
   </a>
   <a href="mailto:pedrohumbertody@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://arabella.dev.br" target="_blank">
+    <img src="https://img.shields.io/badge/Arabella%20Dev-6C63FF?style=for-the-badge&logo=globe&logoColor=white" />
   </a>
 </div>
 
