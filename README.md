@@ -4,7 +4,6 @@ Sou desenvolvedor **fullstack** apaixonado por criar soluções web com
 **React, TypeScript, Node, Prisma e PostgreSQL**.
 
 - Trabalho como desenvolvedor na **Secretaria de Educação do Estado do RN (SEEC)**
-- Analista de sistemas no **Atacado da Maquiagem — Natal/RN**
 - Estudando cada vez mais **arquitetura, clean code e sistemas distribuídos**
 - Gosto de trabalhar com experiência do usuário — a tecnologia deve ser acessível a todos!
 
